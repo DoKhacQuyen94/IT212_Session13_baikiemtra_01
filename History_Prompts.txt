@@ -1,0 +1,31 @@
+Danh sách các Prompt (Câu lệnh) đã sử dụng trong phiên làm việc:
+
+Prompt 1:
+"Bạn là một Chuyên gia Phân tích Hệ thống (System Analyst) lão luyện. Tôi muốn xây dựng một Hệ thống Quản lý Khách sạn & Resort. Hệ thống cần có 3 phân hệ: Đặt phòng, Quản lý phòng, và Thanh toán. Có 3 đối tượng sử dụng: Khách hàng, Lễ tân, Quản lý. Hãy đóng vai trò SA và xác định các User Stories chính cho từng đối tượng này."
+
+Prompt 2:
+"Trong phân hệ Đặt phòng, hãy bổ sung thêm tính năng 'Hủy phòng trước 24h'. Hãy cập nhật lại danh sách User Stories."
+
+Prompt 3:
+"Dựa trên các User Stories trên, hãy viết mã Mermaid cho sơ đồ Use Case thể hiện rõ mối quan hệ giữa 3 Actors và các chức năng chính."
+
+Prompt 4:
+"Hãy thiết kế cơ sở dữ liệu (Database Schema) cho hệ thống này. Viết mã Mermaid cho sơ đồ ERD, định nghĩa rõ các bảng (Users, Rooms, Bookings, Payments), các trường dữ liệu, khóa chính, khóa ngoại và mối quan hệ (1-N, N-N) giữa chúng."
+
+Prompt 5:
+"Trong bảng Bookings, hãy thêm trường status (Enum: PENDING, CONFIRMED, CANCELLED) và trường total_price. Cập nhật lại mã Mermaid cho ERD."
+
+Prompt 6:
+"Bây giờ, hãy tổng hợp tất cả các thông tin trên thành một cấu trúc tài liệu Đặc tả Hệ thống (SRS) hoàn chỉnh. Bao gồm: Giới thiệu, Kiến trúc hệ thống, Đặc tả chức năng, và Thiết kế Database. Lưu ý: Chỉ cung cấp nội dung tài liệu, không kèm theo lời chào hay lời giải thích ngoài lề."
+
+Prompt 7:
+"sinh ra file bản tài liệu đặc tả đi"
+
+Prompt 8:
+"tạo ra file docs hoặc pdf á"
+
+Prompt 9:
+"Dựa trên tài liệu SRS và ERD trên, hãy viết source code Backend hoàn chỉnh bằng Java (Spring Boot). Code theo mô hình RESTful API, có đầy đủ các tầng (Controller, Service, Repository/Model), có kết nối DB (hoặc mock data), viết sẵn các API cho chức năng Đặt phòng và Thanh toán. Hãy viết thêm các test case cơ bản cho các API này. vào cấu trúc của folder @[c:\Users\DoKhacQuyen\Documents\IT212\SS13\kiemtra]"
+
+Prompt 10:
+"sao không dùng gradle mà dùng pom.xml"
